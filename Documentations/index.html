@@ -1,0 +1,186 @@
+<!-- index.html
+     Project documentation page for Job Fit AI -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Job Fit AI - Documentation</title>
+  <style>
+    /* Enable smooth scrolling for all anchor links */
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f4f7fa;
+      color: #333;
+      line-height: 1.7;
+    }
+
+    header {
+      background: linear-gradient(90deg, #4a90e2, #357ABD);
+      color: #fff;
+      padding: 30px 20px;
+      text-align: center;
+      box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+    }
+    header h1 { margin: 0; font-size: 2.5em; }
+    header p { margin-top: 10px; font-size: 1.1em; }
+
+    nav {
+      background: #333;
+      color: #fff;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      padding: 12px 20px;
+      margin: 5px;
+      border-radius: 5px;
+      transition: background 0.3s;
+      font-weight: bold;
+    }
+    nav a:hover { background: #4a90e2; }
+
+    .container {
+      max-width: 1000px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+
+    section {
+      background: #fff;
+      border-radius: 10px;
+      padding: 25px 30px;
+      margin-bottom: 30px;
+      box-shadow: 0 3px 8px rgba(0,0,0,0.05);
+    }
+    h2 { color: #4a90e2; margin-top: 0; border-bottom: 2px solid #eee; padding-bottom: 5px; }
+    h3 { color: #357ABD; }
+
+    ul, ol { margin-left: 20px; }
+    li { margin-bottom: 10px; }
+
+    code { background: #f1f1f1; padding: 3px 6px; border-radius: 4px; font-family: Consolas, monospace; font-size: 0.95em; }
+
+    footer { background: #333; color: #fff; text-align: center; padding: 15px; margin-top: 40px; }
+
+    .faq-item {
+      margin-bottom: 15px;
+      padding: 10px 15px;
+      border-left: 4px solid #4a90e2;
+      background: #f9fbfd;
+      border-radius: 5px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Job Fit AI - Documentation</h1>
+    <p>Intelligent Resume Screening & Candidate Shortlisting Platform</p>
+  </header>
+
+  <nav>
+    <a href="#overview">Overview</a>
+    <a href="#features">Features</a>
+    <a href="#workflow">Workflow</a>
+    <a href="#faq">FAQ</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <div class="container">
+    <section id="overview">
+      <h2>📌 Overview</h2>
+      <p>Job Fit AI is a web-based platform that automates resume screening using AI embeddings to match candidates with job requirements.
+It supports multiple file formats, parses job descriptions, scores candidates with weighted metrics, and allows easy emailing and export of top profiles.</p>
+    </section>
+
+    <section id="features">
+      <h2>✨ Key Features</h2>
+      <ul>
+        <li>📄 Job Description Parsing</li>
+        <li>🧹 Candidate Preprocessing</li>
+        <li>🔎 Embedding-Based Matching</li>
+        <li>📊 Weighted Scoring</li>
+        <li>📧 Automated Emailing</li>
+        <li>⬇️ Download Reports</li>
+        <li>🎨 Theme Support</li>
+      </ul>
+    </section>
+
+    <section id="workflow">
+      <h2>⚙️ Workflow</h2>
+      <ol>
+        <li>Upload job description...</li>
+        <li>Parse into JSON...</li>
+        <li>Preprocess candidate dataset...</li>
+        <li>Generate embeddings...</li>
+        <li>Compute similarity scores...</li>
+        <li>Display top candidates...</li>
+        <li>Send automated emails...</li>
+        <li>Download top candidates CSV...</li>
+      </ol>
+    </section>
+
+    <section id="faq">
+  <h2>❓ FAQ</h2>
+
+  <div class="faq-item">
+    <h3>1. What file formats can I upload for job descriptions?</h3>
+    <p>You can upload <code>.txt</code>, <code>.pdf</code>, or <code>.docx</code> files. The system automatically extracts text from all supported formats.</p>
+  </div>
+
+  <div class="faq-item">
+    <h3>2. How does Job Fit AI evaluate candidates?</h3>
+    <p>Candidates are scored using <strong>AI embeddings</strong> and a <strong>weighted scoring system</strong> across skills, experience, job types, software, and other attributes.</p>
+  </div>
+
+  <div class="faq-item">
+    <h3>3. Can I customize the scoring weights?</h3>
+    <p>Yes, weights for different fields (skills, software, job types, etc.) can be adjusted in the scoring configuration.</p>
+  </div>
+
+  <div class="faq-item">
+    <h3>4. How are emails sent to candidates?</h3>
+    <p>Emails are sent via <code>yagmail</code>, using credentials securely stored in <code>st.secrets</code>. Top candidates receive shortlist emails, others get polite rejection notices.</p>
+  </div>
+
+  <div class="faq-item">
+    <h3>5. Can I download the results?</h3>
+    <p>Yes, top candidates can be downloaded as a <strong>CSV file</strong> for easy review and record keeping.</p>
+  </div>
+
+  <div class="faq-item">
+    <h3>6. Does the platform support multiple themes?</h3>
+    <p>Yes, you can switch between light and dark themes, as well as other predefined color themes for a comfortable UI experience.</p>
+  </div>
+
+  <div class="faq-item">
+    <h3>7. Is my data secure?</h3>
+    <p>Absolutely. Candidate data, job descriptions, and email credentials are securely handled and never exposed publicly.</p>
+  </div>
+</section>
+
+
+    <section id="contact">
+      <h2>📬 Contact</h2>
+      <p>Contact the developer team at <a href="mailto:your_email@example.com">jobfitai.support@example.com</a>.</p>
+    </section>
+  </div>
+
+  <footer>
+    <p>Job Fit AI © 2025 | Documentation</p>
+  </footer>
+</body>
+</html>
